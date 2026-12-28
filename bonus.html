@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Crakk BONUZ - Crakk Alienz</title>
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="img/icon.png" alt="">
+  <a class="brand" href="index.html">Crakk Alienz</a>
+  <nav>
+    <a href="index.html">Game</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="https://jrod-games-studio.github.io/imprint.html">Imprint</a>
+  </nav>
+</header>
+<main>
+  <h1>YOU DID IT!</h1>
+  <p class="lead">100 levelz. 10 mechs. Earth is saved, and the Alien Council owes you one.</p>
+  <p class="quote">HIDDEN TRAKK:<br>"SCREWED 2 HELL!!!"</p>
+  <p>Here is your crakk BONUZ: download it, turn it up loud.</p>
+
+  <!--
+    THE DOWNLOAD: paste the share link (Proton Drive or anything else) between the quotes
+    of BONUS_LINK below. Until then the page says "coming soon".
+    To change the file later, replace it in the shared folder (or paste a new link here);
+    the game itself always links to this page and never needs an update for it.
+  -->
+  <p id="download"><a class="btn" id="bonus-link" href="#">Download the crakk BONUZ</a></p>
+  <p id="soon" class="card" hidden>The download is coming soon. Check back here!</p>
+
+  <p>Want more? Start a new run: the next difficulty is waiting, and every one you beat gives you a new badge.</p>
+  <p><a class="btn alt" href="index.html">Back to the game</a></p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://jrod-games-studio.github.io/imprint.html">Imprint</a>
+  <span>© 2026 <a href="https://jrod-games-studio.github.io/">JRod Games</a></span>
+</footer>
+<script>
+  var BONUS_LINK = "";   // <- paste the download link here
+  if (BONUS_LINK) {
+    var a = document.getElementById("bonus-link");
+    a.href = BONUS_LINK;
+    a.rel = "noopener";
+  } else {
+    document.getElementById("download").hidden = true;
+    document.getElementById("soon").hidden = false;
+  }
+</script>
+</body>
+</html>
